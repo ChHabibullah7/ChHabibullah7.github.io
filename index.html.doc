@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ch Habibullah | App Developer &amp; Web App Developer</title>
+  <meta name="description" content="Official profile of Ch Habibullah — BS Computer Science graduate from Cholistan University of Veterinary and Animal Sciences. Android App Developer and Web App Developer from Pakistan.">
+  <meta name="keywords" content="Ch Habibullah, ChHabibullah7, App Developer, Android Developer, Web App Developer, BS Computer Science, Cholistan University of Veterinary and Animal Sciences, CUVAS, Pakistan">
+  <meta name="author" content="Ch Habibullah">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://chhabibullah7.github.io/">
+
+  <!-- Open Graph / Social & Google Preview -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Ch Habibullah | App Developer &amp; Web App Developer">
+  <meta property="og:description" content="BS Computer Science graduate from Cholistan University of Veterinary and Animal Sciences. App Developer and Web App Developer.">
+  <meta property="og:url" content="https://chhabibullah7.github.io/">
+  <meta property="og:image" content="https://chhabibullah7.github.io/ch-habibullah.jpeg">
+
+  <!-- Twitter / X Preview -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ch Habibullah | App Developer &amp; Web App Developer">
+  <meta name="twitter:description" content="Official portfolio of Ch Habibullah — App Developer &amp; Web App Developer from Pakistan.">
+  <meta name="twitter:image" content="https://chhabibullah7.github.io/ch-habibullah.jpeg">
+
+  <!-- Google Structured Data (Person Schema) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ch Habibullah",
+    "alternateName": "ChHabibullah7",
+    "url": "https://chhabibullah7.github.io/",
+    "image": "https://chhabibullah7.github.io/ch-habibullah.jpeg",
+    "description": "Ch Habibullah is an App Developer and Web App Developer from Pakistan with a BS Computer Science degree from Cholistan University of Veterinary and Animal Sciences.",
+    "jobTitle": "App Developer & Web App Developer",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Cholistan University of Veterinary and Animal Sciences"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "degree",
+      "name": "BS Computer Science"
+    },
+    "knowsAbout": [
+      "App Development",
+      "Android App Development",
+      "Web App Development",
+      "Kotlin & Android XML",
+      "HTML5, CSS3 & JavaScript",
+      "Responsive UI/UX Design",
+      "Offline-First Applications",
+      "Database Basics & Local Storage",
+      "Git & GitHub Pages"
+    ],
+    "nationality": {
+      "@type": "Country",
+      "name": "Pakistan"
+    },
+    "email": "mailto:chhabibullah4567@gmail.com",
+    "sameAs": [
+      "https://github.com/ChHabibullah7"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --bg-alt: #e9eff8;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #d8e2f0;
+      --blue: #1d4ed8;
+      --blue-dark: #1e3a8a;
+      --blue-soft: #eff6ff;
+      --teal: #0f766e;
+      --teal-soft: #f0fdfa;
+      --indigo: #4338ca;
+      --navy: #0f172a;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+      --shadow-lg: 0 16px 36px rgba(15, 23, 42, 0.12);
+    }
+
+    html[data-theme="dark"] {
+      --bg: #0b1120;
+      --bg-alt: #111a2e;
+      --surface: #152038;
+      --text: #f8fafc;
+      --muted: #b8c5d9;
+      --border: #263554;
+      --blue: #3b82f6;
+      --blue-dark: #60a5fa;
+      --blue-soft: rgba(59, 130, 246, 0.14);
+      --teal: #2dd4bf;
+      --teal-soft: rgba(45, 212, 191, 0.12);
+      --indigo: #818cf8;
+      --navy: #070c17;
+      --shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.48);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Sticky Header */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: var(--surface);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.08rem;
+      white-space: nowrap;
+    }
+
+    .brand-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #1d4ed8, #0f766e);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.88rem;
+      font-weight: 800;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      gap: 4px;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.92rem;
+      padding: 8px 13px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--blue);
+      background-color: var(--blue-soft);
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ctrl-btn {
+      padding: 8px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.85rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .ctrl-btn:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    .menu-btn {
+      display: none;
+      padding: 7px 11px;
+      font-size: 1.15rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #1d4ed8, #2563eb);
+      color: #ffffff;
+      box-shadow: 0 6px 16px rgba(29, 78, 216, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #1e3a8a, #1d4ed8);
+    }
+
+    .btn-outline {
+      background-color: var(--surface);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--blue);
+      color: var(--blue);
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 58px 0 54px;
+      background: linear-gradient(135deg, var(--blue-soft) 0%, var(--bg) 52%, var(--teal-soft) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 44px;
+    }
+
+    .hero-text {
+      flex: 1 1 58%;
+      min-width: 0;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 6px;
+      background-color: var(--blue-soft);
+      border: 1px solid var(--border);
+      color: var(--blue);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 2.9rem;
+      line-height: 1.12;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .hero-role {
+      margin: 0 0 16px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--teal);
+    }
+
+    .hero-bio {
+      margin: 0 0 26px;
+      font-size: 1.02rem;
+      color: var(--muted);
+      max-width: 580px;
+    }
+
+    .hero-bio strong {
+      color: var(--text);
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .stats-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .stat-box {
+      flex: 1 1 140px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 15px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1rem;
+      color: var(--blue);
+    }
+
+    .stat-box span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Clean Profile Photo — ZERO text/badges on top */
+    .hero-photo {
+      flex: 0 0 300px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .photo-box {
+      width: 295px;
+      height: 295px;
+      border-radius: 20px;
+      overflow: hidden;
+      background-color: var(--surface);
+      border: 5px solid var(--surface);
+      box-shadow: var(--shadow-lg);
+      outline: 1px solid var(--border);
+    }
+
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    .photo-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1d4ed8, #0f766e);
+      color: #ffffff;
+      font-size: 3.6rem;
+      font-weight: 800;
+    }
+
+    /* Sections */
+    .section {
+      padding: 60px 0;
+    }
+
+    .section.alt {
+      background-color: var(--bg-alt);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-bottom: 30px;
+      max-width: 660px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 6px;
+    }
+
+    .section-head h2 {
+      margin: 0 0 8px;
+      font-size: 1.95rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+
+    /* Responsive Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 1.14rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .icon-sq {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+
+    .sq-blue { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+    .sq-teal { background: linear-gradient(135deg, #0d9488, #0f766e); }
+    .sq-indigo { background: linear-gradient(135deg, #4f46e5, #4338ca); }
+
+    /* Skill Bars */
+    .skill-row {
+      margin-bottom: 16px;
+    }
+
+    .skill-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .skill-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .skill-label span:last-child {
+      color: var(--blue);
+      font-weight: 700;
+    }
+
+    .bar-bg {
+      height: 9px;
+      border-radius: 999px;
+      background-color: var(--bg-alt);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .bar-val {
+      height: 100%;
+      border-radius: 999px;
+    }
+
+    .bv-blue { background: linear-gradient(90deg, #1d4ed8, #3b82f6); }
+    .bv-teal { background: linear-gradient(90deg, #0f766e, #14b8a6); }
+    .bv-indigo { background: linear-gradient(90deg, #4338ca, #6366f1); }
+
+    .tags-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 22px;
+    }
+
+    .tag {
+      padding: 6px 13px;
+      border-radius: 8px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    /* Projects */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .filter-btn {
+      padding: 8px 18px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background-color: var(--surface);
+      color: var(--muted);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .filter-btn.active {
+      background-color: var(--blue);
+      border-color: var(--blue);
+      color: #ffffff;
+    }
+
+    .project-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+    }
+
+    .project-card.hide {
+      display: none;
+    }
+
+    .project-top {
+      padding: 20px 22px;
+      color: #ffffff;
+    }
+
+    .pt-teal { background: linear-gradient(135deg, #0f766e, #0d9488); }
+    .pt-blue { background: linear-gradient(135deg, #1e40af, #2563eb); }
+    .pt-navy { background: linear-gradient(135deg, #0f172a, #334155); }
+
+    .proj-type {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 8px;
+      border-radius: 5px;
+      background-color: rgba(255, 255, 255, 0.22);
+      margin-bottom: 8px;
+    }
+
+    .project-top h3 {
+      margin: 0;
+      font-size: 1.2rem;
+      color: #ffffff;
+    }
+
+    .project-body {
+      padding: 20px 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 14px;
+    }
+
+    .project-body p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+      flex: 1;
+    }
+
+    /* Education */
+    .edu-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--blue);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+      max-width: 820px;
+    }
+
+    .edu-uni {
+      margin: 6px 0 10px;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 1.02rem;
+    }
+
+    /* Contact */
+    .contact-item {
+      padding: 14px 16px;
+      border-radius: 11px;
+      background-color: var(--bg);
+      border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+
+    .contact-item strong {
+      display: block;
+      font-size: 0.84rem;
+      color: var(--text);
+    }
+
+    .contact-item a,
+    .contact-item span {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 0.93rem;
+      word-break: break-all;
+    }
+
+    .contact-item a:hover {
+      color: var(--blue);
+    }
+
+    .field {
+      margin-bottom: 13px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 5px;
+      color: var(--text);
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+
+    .field textarea {
+      min-height: 105px;
+      resize: vertical;
+    }
+
+    .msg-note {
+      display: none;
+      margin-top: 10px;
+      padding: 9px 12px;
+      border-radius: 8px;
+      background-color: var(--teal-soft);
+      border: 1px solid var(--teal);
+      color: var(--teal);
+      font-size: 0.87rem;
+      font-weight: 600;
+    }
+
+    .msg-note.show {
+      display: block;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--navy);
+      color: #e2e8f0;
+      padding: 26px 0;
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .footer-inner a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Modal */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 2000;
+      background-color: rgba(15, 23, 42, 0.68);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .modal-bg.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 490px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 24px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 32px;
+      height: 32px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background-color: var(--bg);
+      color: var(--text);
+      font-size: 1.15rem;
+      cursor: pointer;
+    }
+
+    .modal-box h3 {
+      margin: 0 0 8px;
+      padding-right: 36px;
+      color: var(--text);
+    }
+
+    .modal-box p {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .modal-box ul {
+      margin: 0 0 18px;
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .modal-box li {
+      margin-bottom: 5px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .hero-bio {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .hero-buttons,
+      .stats-row {
+        justify-content: center;
+      }
+
+      .hero-photo {
+        flex: none;
+      }
+
+      .photo-box {
+        width: 235px;
+        height: 235px;
+      }
+
+      .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        background-color: var(--surface);
+        border-bottom: 1px solid var(--border);
+        padding: 12px 18px 16px;
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .nav-links a {
+        display: block;
+        padding: 10px 12px;
+      }
+
+      .menu-btn {
+        display: inline-block;
+      }
+
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        justify-content: center;
+        text-align: center;
+      }
+    }
+
+    @media print {
+      .navbar, .hero-buttons, .filter-bar, .proj-btn, form, #copyBtn, footer, .modal-bg {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+        color: #000000;
+      }
+      .section {
+        padding: 18px 0;
+      }
+      .card, .edu-box, .project-card {
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-go="home">
+        <span class="brand-icon">CH</span>
+        <span>Ch Habibullah</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active" data-go="home">Home</a></li>
+        <li><a href="#about" data-go="about">About</a></li>
+        <li><a href="#skills" data-go="skills">Skills</a></li>
+        <li><a href="#projects" data-go="projects">Projects</a></li>
+        <li><a href="#education" data-go="education">Education</a></li>
+        <li><a href="#contact" data-go="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button type="button" class="ctrl-btn" id="themeBtn">Dark Mode</button>
+        <button type="button" class="ctrl-btn menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-badge">Official Portfolio</span>
+          <h1>Ch Habibullah</h1>
+          <p class="hero-role">App Developer &amp; Web App Developer</p>
+          <p class="hero-bio">
+            I am <strong>Ch Habibullah</strong>, a <strong>BS Computer Science</strong> graduate from
+            <strong>Cholistan University of Veterinary and Animal Sciences</strong>. I design and build
+            clean, fast, reliable, and privacy-friendly Android applications and responsive web apps.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary" data-go="projects">View Projects</a>
+            <a href="#contact" class="btn btn-outline" data-go="contact">Contact Me</a>
+            <button type="button" class="btn btn-outline" onclick="window.print()">Save CV (PDF)</button>
+            <a href="https://github.com/ChHabibullah7" target="_blank" rel="noopener" class="btn btn-outline">GitHub</a>
+          </div>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <strong>BS CS</strong>
+              <span>CUVAS Graduate</span>
+            </div>
+            <div class="stat-box">
+              <strong>Android &amp; Web</strong>
+              <span>Core Specialization</span>
+            </div>
+            <div class="stat-box">
+              <strong>Pakistan</strong>
+              <span>Location</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <div class="photo-box">
+            <img src="ch-habibullah.jpeg" alt="Ch Habibullah" onerror="handlePhotoError(this)">
+            <div class="photo-fallback" id="photoFallback">CH</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">About Me</span>
+          <h2>What I Do</h2>
+          <p>Focused on practical software development with clean UI, reliable performance, and user-first design.</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="icon-sq sq-blue">AP</div>
+            <h3>Android App Development</h3>
+            <p>Lightweight, fast, offline-first utility apps built with Kotlin and clean XML layouts for smooth everyday use.</p>
+          </div>
+          <div class="card">
+            <div class="icon-sq sq-teal">WB</div>
+            <h3>Web App Development</h3>
+            <p>Responsive web apps, portfolios, and clean static sites built using HTML5, CSS3, and modern JavaScript.</p>
+          </div>
+          <div class="card">
+            <div class="icon-sq sq-indigo">UI</div>
+            <h3>UI/UX, SEO &amp; Optimization</h3>
+            <p>Mobile-friendly interfaces, light/dark themes, structured metadata, testing, and fast GitHub Pages hosting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Technical Skills</span>
+          <h2>Development Stack &amp; Expertise</h2>
+          <p>Languages, tools, and engineering practices I apply across mobile and web projects.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="margin-bottom: 16px;">Mobile App Development</h3>
+            <div class="skill-row">
+              <div class="skill-label"><span>Android App Development</span><span>90%</span></div>
+              <div class="bar-bg"><div class="bar-val bv-blue" style="width: 90%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>Kotlin &amp; Android XML</span><span>84%</span></div>
+              <div class="bar-bg"><div class="bar-val bv-teal" style="width: 84%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>Offline-First App Architecture</span><span>88%</span></div>
+              <div class="bar-bg"><div class="bar-val bv-indigo" style="width: 88%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>Local Storage &amp; Database Basics</span><span>80%</span></div>
+              <div class="bar-bg"><div class="bar-val bv-blue" style="width: 80%;"></div></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-bottom: 16px;">Web &amp; Frontend Engineering</h3>
+            <div class="skill-row">
+              <div class="skill-label"><span>HTML5 &amp; CSS3 Responsive Layouts</span><span>92%</span></div>
+              <div class="bar-bg"><div class="bar-val bv-teal" style="width: 92%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>JavaScript &amp; Interactive UI</span><span>82%</span></div>
+              <div class="bar-bg"><div class="bar-val bv-blue" style="width: 82%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>UI / UX Design &amp; Accessibility</span><span>86%</span></div>
+              <div class="bar-bg"><div class="bar-val bv-indigo" style="width: 86%;"></div></div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label"><span>Git, GitHub Pages &amp; SEO</span><span>85%</span></div>
+              <div class="bar-bg"><div class="bar-val bv-teal" style="width: 85%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tags-wrap">
+          <span class="tag">Android Studio</span>
+          <span class="tag">Kotlin</span>
+          <span class="tag">XML Layouts</span>
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Responsive Design</span>
+          <span class="tag">Offline-First Apps</span>
+          <span class="tag">Git &amp; GitHub Pages</span>
+          <span class="tag">Testing &amp; Optimization</span>
+          <span class="tag">JSON-LD &amp; Technical SEO</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Portfolio</span>
+          <h2>Featured Projects</h2>
+          <p>Filter by category and open any project to view details.</p>
+        </div>
+
+        <div class="filter-bar">
+          <button type="button" class="filter-btn active" onclick="filterProjects('all', this)">All Projects</button>
+          <button type="button" class="filter-btn" onclick="filterProjects('mobile', this)">Mobile Apps</button>
+          <button type="button" class="filter-btn" onclick="filterProjects('web', this)">Web Apps</button>
+        </div>
+
+        <div class="grid-3">
+          <article class="project-card" data-category="mobile">
+            <div class="project-top pt-teal">
+              <span class="proj-type">Android App</span>
+              <h3>SplitMint: Bill &amp; Discount</h3>
+            </div>
+            <div class="project-body">
+              <p>Lightweight, 100% offline calculator for splitting bills, tips, taxes, and stacked shopping discounts with zero ads and zero data collection.</p>
+              <button type="button" class="btn btn-primary proj-btn" onclick="openModal('splitmint')">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-top pt-blue">
+              <span class="proj-type">Web Application</span>
+              <h3>Personal Portfolio Website</h3>
+            </div>
+            <div class="project-body">
+              <p>Responsive developer portfolio featuring dark/light themes, printable CV layout, project filters, and structured Google SEO schema.</p>
+              <button type="button" class="btn btn-primary proj-btn" onclick="openModal('portfolio')">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="web">
+            <div class="project-top pt-navy">
+              <span class="proj-type">Static Web</span>
+              <h3>App Privacy &amp; Policy Pages</h3>
+            </div>
+            <div class="project-body">
+              <p>Clean, mobile-friendly documentation and privacy policy pages hosted live on GitHub Pages with readable structure.</p>
+              <button type="button" class="btn btn-outline proj-btn" onclick="openModal('docs')">View Details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Education</span>
+          <h2>Academic Background</h2>
+          <p>Formal computer science education supporting practical app and web development.</p>
+        </div>
+
+        <div class="edu-box">
+          <h3 style="margin: 0; font-size: 1.32rem;">BS Computer Science</h3>
+          <p class="edu-uni">Cholistan University of Veterinary and Animal Sciences (CUVAS)</p>
+          <p style="margin: 0; color: var(--muted);">
+            Core academic foundation in computer science, programming, software engineering, databases,
+            problem-solving, and modern mobile &amp; web application development.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Contact</span>
+          <h2>Get In Touch</h2>
+          <p>Reach out for Android app development, web app projects, or collaborations.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="margin-bottom: 16px;">Direct Contact</h3>
+            <div class="contact-item">
+              <strong>Email</strong>
+              <a href="mailto:chhabibullah4567@gmail.com">chhabibullah4567@gmail.com</a>
+            </div>
+            <div class="contact-item">
+              <strong>GitHub</strong>
+              <a href="https://github.com/ChHabibullah7" target="_blank" rel="noopener">github.com/ChHabibullah7</a>
+            </div>
+            <div class="contact-item">
+              <strong>Location</strong>
+              <span>Pakistan</span>
+            </div>
+            <button type="button" class="btn btn-outline" id="copyBtn" style="width: 100%; margin-top: 6px;" onclick="copyEmail()">Copy Email Address</button>
+            <div class="msg-note" id="copyNote">Email copied: chhabibullah4567@gmail.com</div>
+          </div>
+
+          <form class="card" onsubmit="sendMsg(event)">
+            <h3 style="margin-bottom: 16px;">Send a Message</h3>
+            <div class="field">
+              <label for="uName">Your Name</label>
+              <input id="uName" type="text" placeholder="Enter your full name" required>
+            </div>
+            <div class="field">
+              <label for="uEmail">Your Email</label>
+              <input id="uEmail" type="email" placeholder="you@example.com" required>
+            </div>
+            <div class="field">
+              <label for="uMsg">Message</label>
+              <textarea id="uMsg" placeholder="Write your message or project details..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message via Email</button>
+            <div class="msg-note" id="formNote">Opening your email app...</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ch Habibullah. All rights reserved.</span>
+      <a href="#home" data-go="home">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div class="modal-bg" id="projModal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+      <h3 id="mTitle">Project</h3>
+      <p id="mDesc"></p>
+      <ul id="mList"></ul>
+      <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+        <a id="mLink" href="https://github.com/ChHabibullah7" target="_blank" rel="noopener" class="btn btn-primary" style="flex: 1;">Open GitHub</a>
+        <button type="button" class="btn btn-outline" onclick="closeModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function handlePhotoError(img) {
+      var step = img.getAttribute('data-step') || '0';
+      if (step === '0') {
+        img.setAttribute('data-step', '1');
+        img.src = 'ch-habibullah.jpg';
+      } else if (step === '1') {
+        img.setAttribute('data-step', '2');
+        img.src = 'ch-habibullah.png';
+      } else {
+        img.style.display = 'none';
+        var fb = document.getElementById('photoFallback');
+        if (fb) fb.style.display = 'flex';
+      }
+    }
+
+    var navLinks = document.getElementById('navLinks');
+    var menuBtn = document.getElementById('menuBtn');
+    var ids = ['home', 'about', 'skills', 'projects', 'education', 'contact'];
+
+    function setActive(id) {
+      var links = document.querySelectorAll('.nav-links a');
+      for (var i = 0; i < links.length; i++) {
+        if (links[i].getAttribute('data-go') === id) {
+          links[i].classList.add('active');
+        } else {
+          links[i].classList.remove('active');
+        }
+      }
+    }
+
+    var goItems = document.querySelectorAll('[data-go]');
+    for (var i = 0; i < goItems.length; i++) {
+      goItems[i].addEventListener('click', function (e) {
+        e.preventDefault();
+        var id = this.getAttribute('data-go');
+        var el = document.getElementById(id);
+        if (id === 'home') {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } else if (el) {
+          var top = el.getBoundingClientRect().top + window.pageYOffset - 68;
+          window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+        }
+        setActive(id);
+        navLinks.classList.remove('open');
+      });
+    }
+
+    window.addEventListener('scroll', function () {
+      var pos = window.pageYOffset + 120;
+      var active = 'home';
+      for (var i = 0; i < ids.length; i++) {
+        var el = document.getElementById(ids[i]);
+        if (el && el.offsetTop <= pos) active = ids[i];
+      }
+      setActive(active);
+    }, { passive: true });
+
+    menuBtn.addEventListener('click', function () {
+      navLinks.classList.toggle('open');
+    });
+
+    var themeBtn = document.getElementById('themeBtn');
+    function setTheme(mode) {
+      document.documentElement.setAttribute('data-theme', mode);
+      themeBtn.textContent = mode === 'dark' ? 'Light Mode' : 'Dark Mode';
+      try { localStorage.setItem('ch_habibullah_theme', mode); } catch (e) {}
+    }
+    try {
+      var saved = localStorage.getItem('ch_habibullah_theme');
+      if (saved === 'dark' || saved === 'light') setTheme(saved);
+    } catch (e) {}
+    themeBtn.addEventListener('click', function () {
+      var now = document.documentElement.getAttribute('data-theme');
+      setTheme(now === 'dark' ? 'light' : 'dark');
+    });
+
+    function filterProjects(cat, btn) {
+      var buttons = document.querySelectorAll('.filter-btn');
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove('active');
+      }
+      btn.classList.add('active');
+      var cards = document.querySelectorAll('.project-card');
+      for (var j = 0; j < cards.length; j++) {
+        var ok = cat === 'all' || cards[j].getAttribute('data-category') === cat;
+        cards[j].classList.toggle('hide', !ok);
+      }
+    }
+
+    var info = {
+      splitmint: {
+        title: 'SplitMint: Bill & Discount',
+        desc: 'A lightweight, privacy-friendly Android calculator for quick bill splitting and shopping discounts.',
+        list: [
+          'Instant bill split with tip and tax calculation per person',
+          'Stacked discount calculator showing final price and savings',
+          '100% offline with zero ads and zero unnecessary permissions',
+          'Clean interface built for fast one-hand use'
+        ],
+        url: 'https://github.com/ChHabibullah7'
+      },
+      portfolio: {
+        title: 'Personal Portfolio Website',
+        desc: 'A clean, corporate-style personal website built for speed and strong Google Search visibility.',
+        list: [
+          'Working smooth navigation across all sections and mobile menu',
+          'Light / Dark theme toggle and Save CV (PDF) print layout',
+          'Structured JSON-LD Person Schema and Open Graph image preview',
+          'Project category filter tabs and interactive detail popups'
+        ],
+        url: 'https://github.com/ChHabibullah7/ChHabibullah7.github.io'
+      },
+      docs: {
+        title: 'App Privacy & Policy Pages',
+        desc: 'Responsive static HTML documentation pages hosted live on GitHub Pages.',
+        list: [
+          'Clear, readable privacy policy layouts for mobile apps',
+          'Fast zero-framework HTML & CSS static deployment',
+          'Mobile-friendly typography and clean visual structure'
+        ],
+        url: 'https://github.com/ChHabibullah7'
+      }
+    };
+
+    function openModal(key) {
+      var d = info[key];
+      if (!d) return;
+      document.getElementById('mTitle').textContent = d.title;
+      document.getElementById('mDesc').textContent = d.desc;
+      var html = '';
+      for (var i = 0; i < d.list.length; i++) {
+        html += '<li>' + d.list[i] + '</li>';
+      }
+      document.getElementById('mList').innerHTML = html;
+      document.getElementById('mLink').href = d.url;
+      document.getElementById('projModal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('projModal').classList.remove('open');
+    }
+
+    document.getElementById('projModal').addEventListener('click', function (e) {
+      if (e.target === this) closeModal();
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    function copyEmail() {
+      var email = 'chhabibullah4567@gmail.com';
+      var note = document.getElementById('copyNote');
+      function show() {
+        note.classList.add('show');
+        setTimeout(function () { note.classList.remove('show'); }, 2800);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(show).catch(oldCopy);
+      } else {
+        oldCopy();
+      }
+      function oldCopy() {
+        var ta = document.createElement('textarea');
+        ta.value = email;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        show();
+      }
+    }
+
+    function sendMsg(e) {
+      e.preventDefault();
+      var name = document.getElementById('uName').value.trim();
+      var email = document.getElementById('uEmail').value.trim();
+      var msg = document.getElementById('uMsg').value.trim();
+      var subj = encodeURIComponent('Portfolio Inquiry from ' + name);
+      var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + msg);
+      var note = document.getElementById('formNote');
+      note.classList.add('show');
+      window.location.href = 'mailto:chhabibullah4567@gmail.com?subject=' + subj + '&body=' + body;
+      setTimeout(function () { note.classList.remove('show'); }, 3500);
+    }
+  </script>
+</body>
+</html>
